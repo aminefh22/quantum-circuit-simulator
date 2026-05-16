@@ -1,0 +1,6 @@
+qc.h(0)
+qc.cx(0,1)
+qc.barrier()
+qc.h(1)
+qc.cx(0,1)
+qc.barrier()
